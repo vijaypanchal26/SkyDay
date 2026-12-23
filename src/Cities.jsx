@@ -36,7 +36,9 @@ export function Explore() {
   const request = useApi(cityUrl(query))
   const cities = (request.data?.results || []).map(item => ({
     id: String(item.id), name: item.name, lat: item.latitude, lon: item.longitude,
-    region: [item.admin1, item.country].filter(Boolean).join(', ')
+    region: [item.admin2, item.admin1, item.country].filter((part, i, all) =>
+      part && part !== item.name && all.indexOf(part) === i
+    ).join(", ")
   }))
 
   function search(event) {
