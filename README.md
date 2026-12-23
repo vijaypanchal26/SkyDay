@@ -2,7 +2,7 @@
 
 Search for a city, compare seven daily forecasts and save frequently visited places on this browser. Open-Meteo provides weather and city data. No API key or account is required.
 
-**Live URL** — Pending deployment. Replace this line with the public HTTPS address after publishing.
+[Open SkyDay](https://vijaypanchal26.github.io/SkyDay/) · [Source code](https://github.com/vijaypanchal26/SkyDay)
 
 <img src="screens/explore.png" width="240" alt="Explore results for Montreal"> <img src="screens/forecast.png" width="240" alt="Montreal forecast"> <img src="screens/saved.png" width="240" alt="Saved cities">
 
@@ -41,3 +41,7 @@ Try one letter, an invented name and Toronto. Save a city, reload Saved, reopen 
 ## Credits
 
 React, React DOM, Vite, React Router, Material UI, Emotion and Lucide React. Data from [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with city information from [GeoNames](https://www.geonames.org/). Measurements are rounded and weather codes are grouped into readable labels. OpenAI ChatGPT (Codex) generated this reference implementation, tests and documentation.
+
+## Publish updates
+
+GitHub Pages serves the production files from the main branch in /docs. After testing changes, run `npm run build`, replace the contents of docs with the files from dist, keep docs/.nojekyll, and commit the updated production files along with the source. The app uses relative asset paths and hash routes to support the SkyDay subdirectory.
