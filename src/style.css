@@ -1,0 +1,31 @@
+.bar { margin:auto; width:100%; max-width:680px; gap:4px }
+.brand { display:flex; align-items:center; gap:6px; color:white; text-decoration:none; font-size:22px; font-weight:bold; letter-spacing:-1px; margin-right:auto }
+.bar [aria-current] { background:#ffffff20 }
+main { padding-top:18px; overflow-wrap:anywhere }
+.hero { background:#ffebc5 url('./lake.svg') center/cover; border-radius:22px; padding:24px 20px; min-height:165px }
+small { font-size:11px; font-weight:bold; letter-spacing:1.6px }
+h1 { margin:0; font-size:34px; letter-spacing:-1.5px; line-height:1.2 }
+h2 { margin:20px 0 12px; font-size:20px; letter-spacing:-.6px }
+form,.actions,.metrics,.weather b,.day span { display:flex; gap:10px; align-items:center }
+form { margin-top:18px; align-items:flex-start }
+form input { background:white; border-radius:16px }
+form button { height:56px }
+.panel { background:white; border:1px solid #dce6e1; border-radius:18px; overflow:hidden }
+.panel li+li { border-top:1px solid #e7eeea }
+.panel .MuiListItemButton-root { min-height:70px; padding-right:16px }
+.panel .MuiListItemText-primary { font-weight:bold }
+.panel button { width:44px; height:44px }
+.pin { display:grid; place-items:center; background:#e1f3eb; color:#167564; padding:10px; border-radius:50%; margin-right:12px }
+.actions { justify-content:space-between; margin-bottom:14px }
+.weather { background-position:65% center; padding:17px; font-size:14px; background-image:linear-gradient(90deg,#ffebc5 0%,#ffebc5eb 33%,transparent 90%),url('./lake.svg') }
+.weather strong { display:block; font-size:46px; line-height:1.25; letter-spacing:-2px }
+.metrics { justify-content:center; margin:15px auto; font-size:14px }
+.metrics svg+svg { margin-left:16px }
+.legend { color:#51696b; font-size:13px; margin:-9px 0 12px }
+.panel .day { display:grid; grid-template-columns:1.5fr .7fr 1.2fr .75fr .75fr; min-height:49px; font-size:15px }
+.day span { gap:3px; color:#236f88; font-size:14px }
+.day b:last-of-type,.day div { text-align:right }
+.day div { color:#51696b }
+footer { text-align:center; font-size:12px; color:#51696b; margin:24px 0 }
+footer a { color:inherit; display:inline-block; padding:12px 0 }
+@media(max-width:360px){ .brand {font-size:18px} .bar .MuiButton-startIcon {display:none} }
