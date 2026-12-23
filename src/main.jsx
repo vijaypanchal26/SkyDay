@@ -76,3 +76,7 @@ function App() {
 createRoot(document.getElementById('root')).render(
   <ThemeProvider theme={theme}><CssBaseline/><HashRouter><App/></HashRouter></ThemeProvider>
 )
+
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js')
+}
